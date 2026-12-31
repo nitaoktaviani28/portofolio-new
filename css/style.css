@@ -34,6 +34,8 @@ body {
   cursor: default;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
 }
 
 a {
@@ -333,6 +335,8 @@ nav .nav-links a:hover::after {
 /* ========== SECTIONS ========== */
 section {
   padding: 6rem 3rem;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 .section-label {
@@ -418,6 +422,8 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .about-bio {
@@ -426,6 +432,9 @@ section {
   color: var(--muted);
   margin-bottom: 1rem;
   text-align: justify;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
 }
 
 .about-bio strong {
